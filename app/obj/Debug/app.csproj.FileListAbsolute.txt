@@ -1,0 +1,11 @@
+C:\Users\ADMIN\source\repos\app\app\bin\Debug\app.exe.config
+C:\Users\ADMIN\source\repos\app\app\bin\Debug\app.exe
+C:\Users\ADMIN\source\repos\app\app\bin\Debug\app.pdb
+C:\Users\ADMIN\source\repos\app\app\obj\Debug\app.csproj.AssemblyReference.cache
+C:\Users\ADMIN\source\repos\app\app\obj\Debug\app.Form1.resources
+C:\Users\ADMIN\source\repos\app\app\obj\Debug\app.Properties.Resources.resources
+C:\Users\ADMIN\source\repos\app\app\obj\Debug\app.csproj.GenerateResource.cache
+C:\Users\ADMIN\source\repos\app\app\obj\Debug\app.csproj.CoreCompileInputs.cache
+C:\Users\ADMIN\source\repos\app\app\obj\Debug\app.exe
+C:\Users\ADMIN\source\repos\app\app\obj\Debug\app.pdb
+C:\Users\ADMIN\source\repos\app\app\obj\Debug\app.exe.config
